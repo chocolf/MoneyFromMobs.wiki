@@ -1,2 +1,4 @@
 ### MoneyFromMobs Wiki
-Welcome to the MoneyFromMobs wiki!
+
+## Download and Installation
+
