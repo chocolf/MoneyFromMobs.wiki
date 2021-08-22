@@ -7,9 +7,9 @@ To download MoneyFromMobs visit the [Spigot page](https://www.spigotmc.org/resou
   
 ### Dependancies  
 Before MoneyFromMobs works you will need 3 plugins other plugins:  
-Vault  
-An Economy plugin. EssentialsX comes with a built in economy plugin if you are struggling to find a suitable economy plugin.  
-A permissions plugin. I recommend LuckPerms becaues of its web interface, making it very easy to use.  
+[Vault](https://www.spigotmc.org/resources/vault.34315/)  
+An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
+A permissions plugin. I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) becaues of its web interface, making it very easy to use.  
 
 ### Supported Plugins
 There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs
