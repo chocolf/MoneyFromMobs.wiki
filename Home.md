@@ -1,4 +1,4 @@
-### MoneyFromMobs Wiki
+# MoneyFromMobs Wiki
 
 ## Download and Installation
 
