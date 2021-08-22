@@ -5,7 +5,7 @@ MoneyFromMobs is a Spigot plugin that allows you to make mobs drop money with a 
 ### Downloading MoneyFromMobs  
 To download MoneyFromMobs visit the [Spigot page](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/) and look for the "download now" button. Once downloaded, turn off your server and move the MoneyFromMobs.jar into your /plugins folder. A folder called MoneyFromMobs will now be in your plugins folder which contains the config files for MoneyFromMobs  
   
-### Dependancies  
+### Dependencies
 Before MoneyFromMobs works you will need 3 plugins other plugins:  
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)  
 * An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
