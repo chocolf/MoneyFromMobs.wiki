@@ -1,5 +1,5 @@
 ## Overview
-MoneyFromMobs is a Spigot plugin that allows you to make mobs drop money with a customizable drop chance and amount. MoneyFromMobs includes support for many other plugins like MythicMobs, Worldguard, LevelledMobs, InfernalMobs. Make sure to check out the wiki for any info you need.  
+MoneyFromMobs is a Spigot plugin that allows you to make mobs drop money with a customizable drop chance and amount. MoneyFromMobs includes support for many other plugins like MythicMobs, Worldguard, LevelledMobs, InfernalMobs.  
 
 ## Download and Installation  
 ### Downloading MoneyFromMobs  
