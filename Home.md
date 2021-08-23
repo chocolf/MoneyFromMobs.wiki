@@ -35,5 +35,7 @@ There are a few optional plugins you can download that will enhance your experie
 |/MfmMute|Allows player to individually mute incoming messages when they pick up money|MoneyFromMobs.mute|
 |/MfmDrop <Amount> [NumberOfDrops]|Drops specified amount of money on players cursor. NumberOfDrops is optional|MoneyFromMobs.drop|
 |/MfmEvent <Start/Stop> [Percentage Increase] [Hours] [Minutes] [Seconds]|Create global multipliers for a specified amount of time. For example: "/MfmEvent start 20% 2 0 0" will make all mobs drop 20% more money for 2 hours|MoneyFromMobs.event|
+|-|Allows players to kill mobs to obtain money and pick money up
+|MoneyFromMobs.use|
 
 ## Hooking into MoneyFromMobs
