@@ -28,3 +28,5 @@ There are a few optional plugins you can download that will enhance your experie
   * Adds a multiplier that increases money dropped if the mob was an Infernal Mob
 
 ## Commands and permissions
+
+## Hooking into MoneyFromMobs
