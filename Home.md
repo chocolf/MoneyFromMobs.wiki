@@ -16,13 +16,13 @@ Before MoneyFromMobs works you will need 3 other plugins:
 
 ## Supported Plugins
 There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs. These include:  
-* MythicMobs
+* [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
   * Make Mythic mobs drop money and increase amount dropped based on their level
-* WorldGuard
+* [WorldGuard](https://dev.bukkit.org/projects/worldguard/files)
   * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g /region flag region_name drop-money deny
-* PlaceHolderAPI
+* [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
   * Use the placeholder %moneyfrommobs_latest_picked_up%
-* LorinthsRpgMobs And LevelledMobs
+* [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) And [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
   * Adds a multiplier that increases money dropped based on the mob's level
-* InfernalMobs
+* [InfernalMobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
   * Adds a multiplier that increases money dropped if the mob was an Infernal Mob
