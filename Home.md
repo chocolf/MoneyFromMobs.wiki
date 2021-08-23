@@ -22,7 +22,9 @@ There are a few optional plugins you can download that will enhance your experie
   * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g /region flag region_name drop-money deny
 * [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
   * Use the placeholder %moneyfrommobs_latest_picked_up%
-* [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) And [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
+* [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) and [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
   * Adds a multiplier that increases money dropped based on the mob's level
 * [InfernalMobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
   * Adds a multiplier that increases money dropped if the mob was an Infernal Mob
+
+## Commands and permissions
