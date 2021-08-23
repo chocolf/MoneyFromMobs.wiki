@@ -29,6 +29,6 @@ There are a few optional plugins you can download that will enhance your experie
 
 ## Commands and permissions
 | Command | Description | Permission |
-|------------------------------------|
+|---------|-------------|------------|
 
 ## Hooking into MoneyFromMobs
