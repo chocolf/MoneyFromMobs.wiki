@@ -4,6 +4,7 @@
 3. [Commands and Permissions](https://github.com/chocolf/MoneyFromMobs/wiki#commands-and-permissions)
 4. [Hooking into MoneyFromMobs](https://github.com/chocolf/MoneyFromMobs/wiki#hooking-into-moneyfrommobs)  
   
+  
 ## Download and Installation  
 ### Downloading MoneyFromMobs  
 To download MoneyFromMobs visit the [Spigot page](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/) and look for the "download now" button. Once downloaded, turn off your server and move the MoneyFromMobs.jar into your /plugins folder. A folder called MoneyFromMobs will be created inside of your /plugins folder which contains the config files for MoneyFromMobs  
