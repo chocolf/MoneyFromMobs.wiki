@@ -1,5 +1,8 @@
-## Overview
-MoneyFromMobs is a Spigot plugin that allows you to make mobs drop money with a customizable drop chance and amount. MoneyFromMobs includes support for many other plugins like MythicMobs, Worldguard, LevelledMobs, InfernalMobs.  
+## Contents
+1. [Download and Installation]()  
+2. [Supported Plugins]()
+3. [Commands and Permissions]()
+4. [Hooking into MoneyFromMobs]()
 
 ## Download and Installation  
 ### Downloading MoneyFromMobs  
@@ -11,5 +14,5 @@ Before MoneyFromMobs works you will need 3 other plugins:
 * An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
 * A permissions plugin. I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) becaues of its web interface, making it very easy to use.  
 
-### Supported Plugins
-There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs
+## Supported Plugins
+There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs. These include:  
