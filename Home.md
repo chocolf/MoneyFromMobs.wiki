@@ -1,5 +1,6 @@
 ## Contents
 * [Download and Installation](https://github.com/chocolf/MoneyFromMobs/wiki#download-and-installation)  
+* [Features](https://github.com/chocolf/MoneyFromMobs/wiki#features)
 * [Supported Plugins](https://github.com/chocolf/MoneyFromMobs/wiki#supported-plugins)
 * [Commands and Permissions](https://github.com/chocolf/MoneyFromMobs/wiki#commands-and-permissions)
 * [Hooking into MoneyFromMobs](https://github.com/chocolf/MoneyFromMobs/wiki#hooking-into-moneyfrommobs)  
@@ -13,7 +14,22 @@ Before MoneyFromMobs works you will need 3 other plugins:
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)  
 * An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
 * A permissions plugin. I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) becaues of its web interface, making it very easy to use.  
-
+## Features
+* Make Mobs and Players drop money on death
+* The Looting Enchantment on the killers weapon increases the amount of money dropped using a percentage.
+* Make money drop as an item or make money go straight into the players account.
+* Change the Item type and its Custom Model Data - Also supports Custom heads
+* Change the Drop Chance, Number of Drops and Amount of money dropped on every mob.
+* Permission multipliers allow higher ranks to get more money than lower ranks.
+* Change the Sound, Particle and Message sent when a player picks up money.
+* Option to show message in chat, above action bar or as a Holographic message
+* RGB support for 1.16+
+* Option to stop mobs that were spawned naturally, by spawners or by splitting from a bigger slime from dropping money.
+* Disable money drops in specified Worlds and WorldGuard Regions
+* Players with a full inventory can pick up money when using Paper 1.13+
+* Set max number of drops per minute for each player to combat mob farms
+* Option to Automatically remove money on the ground if it has not been picked up within 1 minute
+* Option to only allow the killer to pick up the dropped money
 ## Supported Plugins
 There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs. These include:  
 * [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
@@ -35,7 +51,7 @@ There are a few optional plugins you can download that will enhance your experie
 |/MfmMute|MoneyFromMobs.mute|Allows player to individually mute incoming messages when they pick up money|
 |/MfmDrop <Amount> [NumberOfDrops]|MoneyFromMobs.drop|Drops specified amount of money on players cursor. NumberOfDrops is optional|
 |/MfmEvent <Start/Stop> [Percentage Increase] [Hours] [Minutes] [Seconds]|MoneyFromMobs.event|Create global multipliers for a specified amount of time. For example: "/MfmEvent start 20% 2 0 0" will make all mobs drop 20% more money for 2 hours|
-||MoneyFromMobs.use(Given by default)|Allows players to kill mobs to obtain money and pick money up|
+||MoneyFromMobs.use (Given by default)|Allows players to kill mobs to obtain money and pick money up|
 ||MoneyFromMobs.PreventMoneyDropOnDeath|Players with this permission will not drop money on death|
 
 ## Hooking into MoneyFromMobs
