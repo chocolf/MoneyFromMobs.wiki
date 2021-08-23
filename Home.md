@@ -31,5 +31,9 @@ There are a few optional plugins you can download that will enhance your experie
 | Command | Description | Permission |
 |---------|-------------|------------|
 |/MfmReload|Reloads the config|MoneyFromMobs.reload|
+|/MfmClear|Clears all money from the ground|MoneyFromMobs.clear|
+|/MfmMute|Allows player to individually mute incoming messages when they pick up money|MoneyFromMobs.mute|
+|/MfmDrop <Amount> [NumberOfDrops]|Drops specified amount of money on players cursor. NumberOfDrops is optional|MoneyFromMobs.drop|
+|/MfmEvent <Start/Stop> [Percentage Increase] [Hours] [Minutes] [Seconds]|Create global multipliers for a specified amount of time. For example: "/MfmEvent start 20% 2 0 0" will make all mobs drop 20% more money for 2 hours|MoneyFromMobs.event|
 
 ## Hooking into MoneyFromMobs
