@@ -16,7 +16,8 @@ Before MoneyFromMobs works you will need 3 other plugins:
 
 ## Supported Plugins
 There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs. These include:  
-* MythicMobs - Make Mythic mobs drop money and increase amount dropped based on their level
+* MythicMobs
+** Make Mythic mobs drop money and increase amount dropped based on their level
 * WorldGuard- Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g /region flag region_name drop-money deny
 * PlaceHolderAPI - Use the placeholder %moneyfrommobs_latest_picked_up%
 * LorinthsRpgMobs - Adds a multiplier that increases money dropped based on the mob's level
