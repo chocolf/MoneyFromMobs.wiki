@@ -67,10 +67,10 @@ There is no Maven repository yet so you will have to download the jar from [Spig
 ### Examples
 ```
 @EventHandler
-	public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
-		Player p = e.getKiller();
-		if (p.getInventory().getItemInMainHand().getItemMeta().getDisplayName() == "Thief's Sword") {
-			e.setDropChance(100);
-		}
-	}
+public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
+&nbspPlayer p = e.getKiller();
+&nbspif (p.getInventory().getItemInMainHand().getItemMeta().getDisplayName() == "Thief's Sword") {
+&nbsp&nbspe.setDropChance(100);
+&nbsp}
+}
 ```
