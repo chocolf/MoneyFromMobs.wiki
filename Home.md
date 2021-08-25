@@ -56,5 +56,12 @@ There are a few optional plugins you can download that will enhance your experie
 
 ## Hooking into MoneyFromMobs
 There is no Maven repository yet so you will have to download the jar from [Spigot](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/) and then reference it manually in the java build path. Then you will need to add MoneyFromMobs to your depend/softdepend section in your plugin.yml file.
-  
+
+### Events
+* AttemptToDropMoneyEvent
+  * Called when a mob dies that is enabled in the config.
+* DropMoneyEvent
+  * Called when a mob dies and drops money or someone uses /MfmDrop
+* GiveMoneyEvent
+  * Called when a player picks up money from the ground or when they kill a mob and money is put straight into their balance
 ### Examples
