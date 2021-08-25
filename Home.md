@@ -35,7 +35,7 @@ There are a few optional plugins you can download that will enhance your experie
 * [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
   * Make Mythic mobs drop money and increase amount dropped based on their level
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard/files)
-  * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g /region flag region_name drop-money deny
+  * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g `/region flag region_name drop-money deny`
 * [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
   * Use the placeholder %moneyfrommobs_latest_picked_up%
 * [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) and [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
@@ -50,7 +50,7 @@ There are a few optional plugins you can download that will enhance your experie
 |/MfmClear|MoneyFromMobs.clear|Clears all money from the ground|
 |/MfmMute|MoneyFromMobs.mute|Allows player to individually mute incoming messages when they pick up money|
 |/MfmDrop \<Amount> [NumberOfDrops] |MoneyFromMobs.drop|Drops specified amount of money on players cursor. NumberOfDrops is optional|
-|/MfmEvent <Start/Stop> [Percentage Increase] [Hours] [Minutes] [Seconds]|MoneyFromMobs.event|Create global multipliers for a specified amount of time. For example: "/MfmEvent start 20% 2 0 0" will make all mobs drop 20% more money for 2 hours|
+|/MfmEvent <Start/Stop> [Percentage Increase] [Hours] [Minutes] [Seconds]|MoneyFromMobs.event|Create global multipliers for a specified amount of time. For example: `/MfmEvent start 20% 2 0 0" will make all mobs drop 20% more money for 2 hours`|
 ||MoneyFromMobs.use (Given by default)|Allows players to kill mobs to obtain money and pick money up|
 ||MoneyFromMobs.PreventMoneyDropOnDeath|Players with this permission will not drop money on death|
 
