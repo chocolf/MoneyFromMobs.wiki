@@ -57,4 +57,4 @@ There are a few optional plugins you can download that will enhance your experie
 ## Hooking into MoneyFromMobs
 There is no Maven repository yet so you will have to download the jar from Spigot and then reference it manually in the java build path. Then you will need to add MoneyFromMobs to your depend/softdepend section in your plugin.yml file.
   
-###Examples
+### Examples
