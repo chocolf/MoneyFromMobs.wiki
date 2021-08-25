@@ -61,6 +61,8 @@ There is no Maven repository yet so you will have to download the jar from [Spig
 | Event | Description | Functions |
 |-------|-------------|-----------|
 |AttemptToDropMoneyEvent|Called when a mob dies that is enabled in the config|getDropChance(), setDropChance(), getEntity(), getKiller()|
+|DropMoneyEvent|Called when a mob dies and drops money or someone uses /MfmDrop|getAmount(), setAmount(), getLocation(), setLocation(), getKiller(), getEntity(), getNumberOfDrops(), setNumberOfDrops(), getItemToDrop(), setItemToDrop()|
+|GiveMoneyEvent|Called when a player picks up money from the ground or when they kill a mob and money is put straight into their balance|getPlayer(), getAmount(), setAmount(), getSound(), setSound(), getParticle(), setParticle()|
 
 
 
