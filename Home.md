@@ -65,6 +65,7 @@ There is no Maven repository yet so you will have to download the jar from [Spig
 * GiveMoneyEvent
   * Called when a player picks up money from the ground or when they kill a mob and money is put straight into their balance
 ### Examples
+The first example shows that if the killer was holding a sword named "Thief's Sword" the drop chance for money to drop will always be 100%
 ```
 @EventHandler
 public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
