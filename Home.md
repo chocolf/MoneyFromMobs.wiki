@@ -69,10 +69,10 @@ The first example shows that if the killer was holding a sword named "Thief's Sw
 ```
 @EventHandler
 public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
-    Player p = e.getKiller();
-    if (p.getInventory().getItemInMainHand().getItemMeta().getDisplayName() == "Thief's Sword") {
-        e.setDropChance(100);
-    }
+	Player p = e.getKiller();
+	if (p.getInventory().getItemInMainHand().getItemMeta().getDisplayName() == "Thief's Sword") {
+		e.setDropChance(100);
+	}
 }
 ```
 The second example shows
