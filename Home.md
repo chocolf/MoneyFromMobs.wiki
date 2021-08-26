@@ -70,7 +70,9 @@ The first example shows that if the killer was holding an item named "Thief's Sw
 @EventHandler
 public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
 	Player p = e.getKiller();
-	if (p.getInventory().getItemInMainHand().getItemMeta().getDisplayName() == "Thief's Sword") {
+	String killersWeaponName = p.getInventory().getItemInMainHand().getItemMeta().getDisplayName();
+	
+	if (killersWeaponName.equals("Thief's Sword")) {
 		e.setDropChance(100);
 	}
 }
@@ -83,6 +85,7 @@ The second example shows that if the killer was holding an item named "King Mida
 public void onDropMoneyEvent(DropMoneyEvent e) {
 	Player p = e.getKiller();
 	String killersWeaponName = p.getInventory().getItemInMainHand().getItemMeta().getDisplayName();
+
 	if (killersWeaponName.equals("King Midas's Sword")) {
 		e.getItemToDrop().setType(Material.GOLD_INGOT);
 		e.setAmount(e.getAmount()*2);
