@@ -70,6 +70,7 @@ The first example shows that if the killer is holding an item named "Thief's Swo
 @EventHandler
 public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
 	Player p = e.getKiller();
+	if (p == null) return;
 	String killersWeaponName = p.getInventory().getItemInMainHand().getItemMeta().getDisplayName();
 	
 	if (killersWeaponName.equals("Thief's Sword")) {
@@ -84,10 +85,11 @@ The second example shows that if the killer is holding an item named "King Midas
 @EventHandler
 public void onDropMoneyEvent(DropMoneyEvent e) {
 	Player p = e.getKiller();
+	if (p == null) return;
 	String killersWeaponName = p.getInventory().getItemInMainHand().getItemMeta().getDisplayName();
 
 	if (killersWeaponName.equals("King Midas's Sword")) {
-		e.getItemToDrop().setType(Material.GOLD_INGOT);
+		e.setItemToDrop(new ItemStack(Material.GOLD_INGOT));
 		e.setAmount(e.getAmount()*2);
 	}
 }
@@ -99,10 +101,20 @@ The third example shows that if the killer is wearing a helmet named "King Midas
 @EventHandler 
 public void onGiveMoney(GiveMoneyEvent e) {
 	Player p = e.getPlayer();
-	String killersHelmetName = p.getInventory().getHelmet().getItemMeta().getDisplayName();
-	if (killersHelmetName.equals("King Midas's Crown")) {
-		p.setHealth(p.getHealth() + 4);
-		p.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 60, 2));
+	if (p == null) return;
+	ItemStack killersHelmet = p.getInventory().getHelmet();
+	if ( killersHelmet != null) {
+		String killersHelmetName = killersHelmet.getItemMeta().getDisplayName();
+		if (killersHelmetName.equals("King Midas's Crown")) {
+			if (p.getHealth() + 4 <= 20) {
+				p.setHealth(p.getHealth() + 4);
+			}
+			else {
+				p.setHealth(20);
+			}
+			
+			p.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 60, 1));
+		}
 	}
 }
 ```
