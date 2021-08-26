@@ -75,7 +75,7 @@ public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
 	}
 }
 ```
-\  
+<\br>
 The second example shows that if the killer was holding an item named "King Midas's Sword" the item to be dropped would changed into a gold ingot instead of whatever was set in the config and the amount to be dropped would be doubled
 ```
 @EventHandler
