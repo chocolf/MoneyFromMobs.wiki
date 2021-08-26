@@ -76,3 +76,14 @@ public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
 }
 ```
 The second example shows
+```
+@EventHandler
+public void onDropMoneyEvent(DropMoneyEvent e) {
+	Player p = e.getKiller();
+	String killersWeaponName = p.getInventory().getItemInMainHand().getItemMeta().getDisplayName();
+	if (killersWeaponName.equals("King Midas's Sword")) {
+		e.getItemToDrop().setType(Material.GOLD_INGOT);
+		e.setAmount(e.getAmount()*2);
+	}
+}
+```
