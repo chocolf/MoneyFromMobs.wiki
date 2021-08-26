@@ -92,3 +92,17 @@ public void onDropMoneyEvent(DropMoneyEvent e) {
 	}
 }
 ```
+<br/>
+The third example shows that if the killer was wearing a helmet named "King Midas's Crown" when they picked up money they will be healed for 2 hearts and will gain speed 2 for 3 seconds
+
+```
+@EventHandler 
+public void onGiveMoney(GiveMoneyEvent e) {
+	Player p = e.getPlayer();
+	String killersHelmetName = p.getInventory().getHelmet().getItemMeta().getDisplayName();
+	if (killersHelmetName.equals("King Midas's Crown")) {
+		p.setHealth(p.getHealth() + 4);
+		p.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 60, 2));
+	}
+}
+```
