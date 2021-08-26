@@ -65,7 +65,7 @@ There is no Maven repository yet so you will have to download the jar from [Spig
 |GiveMoneyEvent|Called when a player picks up money from the ground or when they kill a mob and money is put straight into their balance|getPlayer(), getAmount(), setAmount(), getSound(), setSound(), getParticle(), setParticle()|
 
 ### Examples
-The first example shows that if the killer was holding a sword named "Thief's Sword" the drop chance for money to drop will always be 100%
+The first example shows that if the killer was holding an item named "Thief's Sword" the drop chance for money to drop will always be 100%
 ```
 @EventHandler
 public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
@@ -75,7 +75,7 @@ public void onAttemptToDropMoney(AttemptToDropMoneyEvent e) {
 	}
 }
 ```
-The second example shows
+The second example shows that if the killer was holding an item named "King Midas's Sword" the item to be dropped would change into a gold ingot instead of whatever was set in the config and the amount to be dropped would be doubled
 ```
 @EventHandler
 public void onDropMoneyEvent(DropMoneyEvent e) {
