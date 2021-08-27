@@ -30,6 +30,7 @@ Before MoneyFromMobs works you will need 3 other plugins:
 * Set max number of drops per minute for each player to combat mob farms
 * Option to Automatically remove money on the ground if it has not been picked up within 1 minute
 * Option to only allow the killer to pick up the dropped money
+* Create events where players can earn more money for a certain amount of time
 ## Supported Plugins
 There are a few optional plugins you can download that will enhance your experience with MoneyFromMobs. These include:  
 * [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
