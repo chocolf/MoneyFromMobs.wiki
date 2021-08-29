@@ -1,6 +1,6 @@
 ## Contents
 * [Download and Installation](https://github.com/chocolf/MoneyFromMobs/wiki#download-and-installation)  
-* [Contact Me](https://github.com/chocolf/MoneyFromMobs/wiki#support)
+* [Contact Me](https://github.com/chocolf/MoneyFromMobs/wiki#contact-me)
 * [Features](https://github.com/chocolf/MoneyFromMobs/wiki#features)
 * [Supported Plugins](https://github.com/chocolf/MoneyFromMobs/wiki#supported-plugins)
 * [Commands and Permissions](https://github.com/chocolf/MoneyFromMobs/wiki#commands-and-permissions)
