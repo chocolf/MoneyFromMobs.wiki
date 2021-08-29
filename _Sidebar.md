@@ -8,6 +8,6 @@
 * [Hooking into MoneyFromMobs](https://github.com/chocolf/MoneyFromMobs/wiki#hooking-into-moneyfrommobs)  
 
 ## Files
-* [Config.yml]()
-* [Multipliers.yml]()
-* [MfmMythicMobs.yml]()
+* [Config.yml](https://github.com/chocolf/MoneyFromMobs/blob/main/MoneyFromMobs/src/main/resources/config.yml)
+* [Multipliers.yml](https://github.com/chocolf/MoneyFromMobs/blob/main/MoneyFromMobs/src/main/resources/Multipliers.yml)
+* [MfmMythicMobs.yml](https://github.com/chocolf/MoneyFromMobs/blob/main/MoneyFromMobs/src/main/resources/MfmMythicMobs.yml)
