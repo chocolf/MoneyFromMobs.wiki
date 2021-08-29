@@ -1,5 +1,6 @@
 ## Contents
 * [Download and Installation](https://github.com/chocolf/MoneyFromMobs/wiki#download-and-installation)  
+* [Support](https://github.com/chocolf/MoneyFromMobs/wiki#support)
 * [Features](https://github.com/chocolf/MoneyFromMobs/wiki#features)
 * [Supported Plugins](https://github.com/chocolf/MoneyFromMobs/wiki#supported-plugins)
 * [Commands and Permissions](https://github.com/chocolf/MoneyFromMobs/wiki#commands-and-permissions)
@@ -14,6 +15,9 @@ Before MoneyFromMobs works you will need 3 other plugins:
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)  
 * An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
 * A permissions plugin. I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) becaues of its web interface, making it very easy to use.  
+## Support/Contact me
+Found a bug, have a suggestion, or need help? [PM me on Spigot](https://www.spigotmc.org/conversations/add?to=chocolf) or post it in the [Discussion](https://www.spigotmc.org/threads/money-from-mobs-1-12-1-16-5.440514/) section of the plugin. You can also make a post on the [Issue Tracker](https://github.com/chocolf/MoneyFromMobs/issues) but I may take longer to reply since I don't check GitHub as much.
+
 ## Features
 * Make Mobs and Players drop money on death
 * The Looting Enchantment on the killers weapon increases the amount of money dropped using a percentage.
