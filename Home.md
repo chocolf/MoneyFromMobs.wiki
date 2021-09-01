@@ -16,7 +16,7 @@ Before MoneyFromMobs works you will need 3 other plugins:
 * An Economy plugin. ([EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) comes with a built in economy plugin if you are struggling to find a suitable economy plugin.)  
 * A permissions plugin. I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) becaues of its easy to use web interface, 
 ## Contact Me
-Found a bug, have a suggestion, or need help? [PM me on Spigot](https://www.spigotmc.org/conversations/add?to=chocolf) or post it in the [Discussion](https://www.spigotmc.org/threads/money-from-mobs-1-12-1-16-5.440514/) section of the plugin. You can also make a post on the [Issue Tracker](https://github.com/chocolf/MoneyFromMobs/issues) but I may take longer to reply since I don't check GitHub as much.
+Found a bug, have a suggestion, or need help? [PM me on Spigot](https://www.spigotmc.org/conversations/add?to=chocolf) or post it in the [Discussion](https://www.spigotmc.org/threads/money-from-mobs-1-12-1-16-5.440514/) section of the plugin. You can also make a post on the [Issue Tracker](https://github.com/chocolf/MoneyFromMobs/issues) but I may take longer to reply since I don't check GitHub as much. Before reporting a bug, make sure you are using [PaperMC](https://papermc.io/downloads) and the latest version of MoneyFromMobs
 
 ## Features
 * Make Mobs and Players drop money on death
