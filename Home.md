@@ -51,6 +51,7 @@ There are a few optional plugins you can download that will enhance your experie
 ## Commands and Permissions
 | Command | Permission | Description|
 |---------|-------------|------------|
+|/MfmHelp|MoneyFromMobs.help|Shows all commands for MoneyFromMobs|
 |/MfmReload|MoneyFromMobs.reload|Reloads the config|
 |/MfmClear|MoneyFromMobs.clear|Clears all money from the ground|
 |/MfmMute|MoneyFromMobs.mute|Allows player to individually mute incoming messages when they pick up money|
