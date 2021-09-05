@@ -42,9 +42,8 @@ There are a few optional plugins you can download that will enhance your experie
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard/files)
   * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g `/region flag region_name drop-money deny`
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-  * Available Placeholders: 
-    * %moneyfrommobs_latest_picked_up% - Shows the latest amount of money a player picked up 
-    * %moneyfrommobs_current_event_multiplier% - Shows the current event multiplier from /MfmEvent start
+  * %moneyfrommobs_latest_picked_up% - Shows the latest amount of money a player picked up 
+  * %moneyfrommobs_current_event_multiplier% - Shows the current event multiplier from /MfmEvent start
 * [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) and [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
   * Adds a multiplier that increases money dropped based on the mob's level
 * [InfernalMobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
