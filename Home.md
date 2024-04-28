@@ -62,7 +62,21 @@ There are a few optional plugins you can download that will enhance your experie
 ||MoneyFromMobs.PreventMoneyDropOnDeath|Players with this permission will not drop money on death|
 
 ## Hooking into MoneyFromMobs
-There is no Maven repository yet so you will have to download the jar from [Spigot](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/) and then reference it manually in the java build path. Then you will need to add MoneyFromMobs to your depend/softdepend section in your plugin.yml file.
+You can either download the jar from [Spigot](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/) and then reference it manually in the java build path. or add the following to your pom.xml
+```
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+
+        <dependency>
+            <groupId>com.github.chocolf</groupId>
+            <artifactId>MoneyFromMobs</artifactId>
+            <version>4.82</version>
+        </dependency>
+```
+
+Then you will need to add MoneyFromMobs to your depend/softdepend section in your plugin.yml file.
 
 ### Events
 | Event | Description | Functions |
