@@ -43,7 +43,8 @@ There are a few optional plugins you can download that will enhance your experie
   * Disable money drops in certain regions by using the flag 'drop-money' or 'player-drop-money' e.g `/region flag region_name drop-money deny`
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
   * %moneyfrommobs_latest_picked_up% - Shows the latest amount of money a player picked up 
-  * %moneyfrommobs_current_event_multiplier% - Shows the current event multiplier from /MfmEvent start
+  * %moneyfrommobs_current_event_multiplier% - Shows the current event multiplier from /MfmEvent start]
+  * %moneyfrommobs_current_event_time_left_seconds% - Shows the time left in seconds for the current event multiplier
 * [LorinthsRpgMobs](https://www.spigotmc.org/resources/lorinthsrpgmobs.53568/) and [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs-for-1-16-x-1-17-x.74304/)
   * Adds a multiplier that increases money dropped based on the mob's level
 * [InfernalMobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
@@ -56,7 +57,8 @@ There are a few optional plugins you can download that will enhance your experie
 |/MfmReload|MoneyFromMobs.reload|Reloads the config|
 |/MfmClear|MoneyFromMobs.clear|Clears all money from the ground. Can also be used to remove glitched holographic messages|
 |/MfmMute|MoneyFromMobs.mute|Allows player to individually mute incoming messages when they pick up money|
-|/MfmDrop \<Amount> [NumberOfDrops] |MoneyFromMobs.drop|Drops specified amount of money on players cursor. NumberOfDrops is optional|
+|/AdminDropMoney \<Amount> [NumberOfDrops] [World] [PosX] [PosY] [PosZ] |MoneyFromMobs.AdminDropMoney|Drops specified amount of money on players cursor. NumberOfDrops and position are optional|
+|/DropMoney \<Amount> | MoneyFromMobs.DropMoney | Drops specified amount of money infront of the player and takes from their balance (will not let the player drop more than they own) |
 |/MfmEvent <Start/Stop> [Percentage Increase] [Duration e.g. 1h10m0s]|MoneyFromMobs.event|Create global multipliers for a specified amount of time. For example: `/MfmEvent start 20% 1h10m0s` will make all mobs drop 20% more money for 1 hour 10 minutes|
 ||MoneyFromMobs.use<br/> (Given by default)|Allows players to kill mobs to obtain money and pick money up|
 ||MoneyFromMobs.PreventMoneyDropOnDeath|Players with this permission will not drop money on death|
