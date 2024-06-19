@@ -74,7 +74,7 @@ You can either download the jar from [Spigot](https://www.spigotmc.org/resources
         <dependency>
             <groupId>com.github.chocolf</groupId>
             <artifactId>MoneyFromMobs</artifactId>
-            <version>4.82</version>
+            <version>4.9</version>
         </dependency>
 ```
 
